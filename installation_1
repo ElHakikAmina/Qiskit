@@ -1,0 +1,15 @@
+Go to google/ search miniconda/
+go to miniconda/installing miniconda/windows instalation
+Go to anaconda website / sign up
+download miniconda
+execute it
+check: add anaconda to my path environement variable 
+ open terminal in visual studio
+ conda create name <env>
+ conda activate <env>
+ conda install pip
+ pip install qiskit
+ pip install matpoltlib
+ pip install qiskit_ibm_runtime
+ pip install pylatexenc
+ create a folder with extension : .ipynb
