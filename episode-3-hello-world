@@ -6,3 +6,13 @@ qc.h(0)
 qc.cx(0, 1)
 
 qc.draw(output='mpl')
+from qiskit.quantum_info import Pauli
+
+ZZ = Pauli('ZZ')
+ZI = Pauli('ZI')
+IZ = Pauli('IZ')
+XX = Pauli('XX')
+XI = Pauli('XI')
+IX = Pauli('IX')
+
+observables = [ZZ, ZI, IZ, XX, XI, IX]
