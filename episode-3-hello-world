@@ -16,3 +16,11 @@ XI = Pauli('XI')
 IX = Pauli('IX')
 
 observables = [ZZ, ZI, IZ, XX, XI, IX]
+
+from qiskit_aer.primitives import Estimator
+
+estimator = Estimator()
+
+job = estimator.run([qc] * len(observables), observables)
+
+job.result()
